@@ -9,6 +9,9 @@ class Mage : public Player{
        string attack() override{
             return "I will crush you with the power of my arcane missiles!";
        }
+       string getType() override{
+          return "Mage";
+       }
 
 };
 

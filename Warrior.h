@@ -9,6 +9,9 @@ class Warrior : public Player{
        string attack() override{
             return "I will destroy you with my sword, foul demon!";
        }
+       string getType() override{
+          return "Warrior";
+       }
 
 };
 

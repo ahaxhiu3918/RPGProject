@@ -17,9 +17,9 @@ int main(){
     //---------------------- Initialisation of variables
     int numC;
     vector<Player*> playerVector;
+    ofstream outputFile("characters.txt");
 
-
-    //-------------------------
+    //------------------------- Creation of characters
 
     cout<<"How many characters do you want to create ? "<<endl;
     cin>> numC;
@@ -42,11 +42,27 @@ int main(){
         if(associateType(characterType) == "Warrior"){
             playerVector.push_back(new Warrior(characterName,associateRace(characterRace)));
         }
+        else if(associateType(characterType) == "Priest"){
+            playerVector.push_back(new Priest(characterName,associateRace(characterRace)));
+        }
+        else if(associateType(characterType) == "Mage"){
+            playerVector.push_back(new Mage(characterName,associateRace(characterRace)));
+        }
 
     }
 
-    cout<<playerVector[0]->attack()<<endl;
+    //------------------------- Saving of characters' data
+    outputFile<<setw(15)<<"Character's name"<<setw(15)<<" type"<<setw(15)<<" race"<<endl;
 
+
+    for(int i = 0; i<playerVector.size();i++){
+    
+
+    outputFile<<setw(15)<<playerVector[i]->getName()<<setw(15)<<playerVector[i]->getType()<<setw(15)<<playerVector[i]->whatRace()<<endl;
+
+
+    }
+    outputFile.close();
     return 1;
 }
 

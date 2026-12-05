@@ -9,6 +9,9 @@ class Priest : public Player{
        string attack() override{
             return "I will assault you with Holy Wrath!";
        }
+       string getType() override{
+          return "Priest";
+       }
 
 };
 

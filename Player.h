@@ -20,6 +20,7 @@ class Player{
         void setHitPoints(int hitPoints);
         void setMagicPoints(int magicPoints);
         virtual string attack() =0;
+        virtual string getType() =0; // for getting the type of the character
 
 
     private:

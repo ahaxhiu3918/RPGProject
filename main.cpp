@@ -63,6 +63,14 @@ int main(){
 
     }
     outputFile.close();
+
+    for(int i = 0; i<playerVector.size();i++){
+
+        cout<<"My name is "<<playerVector[i]->getName()<<" ! I am a "<<playerVector[i]->getType()<<" from the "<<playerVector[i]->whatRace()<<" race"<<endl;
+        cout<<"My attack is "<<playerVector[i]->attack()<<endl;
+
+    }
+
     return 1;
 }
 

@@ -24,3 +24,9 @@ Requires a C++17 compiler.
 make
 ./main
 ```
+
+## Possible Future Improvements
+
+    - Since the code uses a vector for dynamic allocation instead of an array, one could code a dynamic way of creating chracters without the first question (number of players)
+    - One could add a function of showing all the characters created 
+    - One could modify the code, as to always input or delete characters contained in the characters.txt file
